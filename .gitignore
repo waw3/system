@@ -6,10 +6,8 @@
 .DS_Store
 Thumbs.db
 /bower_components
-.env
 .env.backup
 /.idea
-/.vscode
 /.vagrant
 Homestead.json
 Homestead.yaml
@@ -44,3 +42,4 @@ resources/docs
 
 .phpunit.result.cache
 /storage/.license
+config.bat
